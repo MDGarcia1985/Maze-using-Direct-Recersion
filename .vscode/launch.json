@@ -1,0 +1,16 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Run maze_app",
+			"type": "cppvsdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}\\maze_app.exe",
+			"args": [],
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}",
+			"console": "integratedTerminal",
+			"preLaunchTask": "Build maze_app"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+# Build outputs
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.idb
+*.lib
+*.exp
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+Debug/
+Release/
+x64/
+x86/
+
+# MSVC intermediate folders
+*.tlog
+*.lastbuildstate
+ipch/
+
+# Project-specific generated folders
+Maze usi.7639d882/
+
+# VS Code
+.vscode/*.log
+
+# OS files
+Thumbs.db
+.DS_Store
